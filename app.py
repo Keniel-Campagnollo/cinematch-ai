@@ -6,7 +6,14 @@ import pandas as pd
 import streamlit as st
 
 from sklearn.preprocessing import normalize
+from src.preparar_nuvem import garantir_dados
 
+try:
+    garantir_dados()
+except Exception as erro:
+    st.error("Erro ao preparar os dados.")
+    st.exception(erro)
+    st.stop()
 
 # ==========================================
 # 1. CONFIGURACAO DO SITE
