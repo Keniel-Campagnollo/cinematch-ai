@@ -1,0 +1,24 @@
+@'
+# Credenciais
+.streamlit/
+.env
+.env.*
+!.env.example
+
+# Ambiente virtual Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dados locais e cache
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor
+.vscode/
+.DS_Store
+'@ | Set-Content -Path .gitignore -Encoding UTF8
